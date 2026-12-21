@@ -1,0 +1,62 @@
+# 三电平 NPC 预测控制能否提前保证下一周期的开关预算？
+
+**Can a three-level NPC rectifier certify its next-window switching budget?**
+
+[zzzzzzzzc1019](https://github.com/zzzzzzzzc1019) · Research note v0.1.0 · 开放问题、数学推导与反例
+
+> 在一个 20 ms 窗口开始之前，仅根据此刻已经掌握的信息，能否证明既定的有限控制集预测控制器在接下来的 2,000 拍中，合计开通不超过 1,777 次？
+
+这个问题来自 10 kV、1 MW 固态变压器前级三相三电平 NPC 整流器的降阶仿真。每拍最多有 3 次开通。控制器先保留电流与中点电位性能足够好的动作，再从中选开通次数最少的动作。允许牺牲多少性能，由容差 $\varepsilon$ 决定。
+
+在一段**已经发生的轨迹**上，可以精确求出满足预算的最小容差。下一周期的电流、可用动作和代价会随闭环演化。历史统计量能否继续保证预算，是另一个需要证明的命题。
+
+## 一个可复查的反例
+
+在策略 B 下复制同一段 22,000 拍的历史。第 12 窗开始时，参考幅值均为 0.5 pu，容差均为 0.001232967195180181。用这个容差回放上一窗，恰好得到 1,777 次开通。从新窗的第二个采样点起，仅改变未来参考幅值。
+
+| 下一窗的参考幅值 | 决策开通 | 同窗门极开通 | 决策超出预算 | 窗内重置 |
+|---|---:|---:|---:|---|
+| 保持 0.5 pu | 1,790 | 1,791 | 13 | 否 |
+| 降至 0.4 pu | 1,694 | 1,695 | 0 | 否 |
+| 升至 0.6 pu | 1,866 | 1,867 | 89 | 否 |
+| 1 ms 斜坡升至 1 pu | 2,518 | 2,519 | 741 | 否 |
+
+同一历史对应守约和越界两种结果。只要允许的未来包含表中越界分支，就不能给这个控制器在该初态下出具无条件保证。这个反例没有排除其他控制律或带有额外先验信息的情形。
+
+## 数学问题
+
+在每拍建立三个“把开通数限制到 0、1、2 次分别需要多少容差”的阈值。把一窗的 6,000 个阈值升序排列，采用从 1 开始的下标。若整个下一窗使用同一容差 $x$，令 $q$ 为该窗第 4,223 个有序阈值。需要核验
+
+$$
+\sup_{\omega\in\Omega(\mathcal I^-)} q_{w+1}^{\pi,x,\omega} \le x .
+$$
+
+$\pi$ 是既定控制器，$\mathcal I^-$ 是窗前信息，$\Omega$ 是与这些信息相容的非空未来集合。每个未来都要按同一控制器重新演化。**开放问题是如何在窗前得到这个最坏值的可信上界，并说明计算开销、适用域和重复运行的条件。** 若窗中重置容差，必须改用逐拍计数。
+
+## 阅读与复现
+
+1. [推导 I · 从权重决策边界到冻结预算反求](01-model.md) 介绍延迟、中点电流、非支撑决策和次序统计量。
+2. [推导 II · 从历史恒等式到事前保证](02-guarantees.md) 给出量词、证明、条件界、窗内重置和递归可行性要求。
+3. [复现实验与数据字典](03-experiments.md) 解释同历史分叉、固定权重对照和证据边界。
+4. [相关工作与问题分界](04-references.md) 列出可以核查的先例及其与本问题的关系。
+
+已有 Python 3.12 和 NumPy 的环境中，在仓库根目录运行以下命令。第一条命令新建输出目录，第二条将计算结果和随附快照对照。
+
+~~~bash
+python simulate.py run01
+python verify.py run01
+~~~
+
+只核对随附结果时，运行 `python verify.py`。可直接查看 [93 条分支](forks.csv)、[9 个冻结窗口](separation.csv) 和 [前缀条件示例](prefix.csv)。
+
+## English summary
+
+For each sample, three thresholds encode the minimum performance tolerance needed to allow at most zero, one or two turn-ons. With a fixed state trace and an unchanged fallback, the total count equals the number of thresholds strictly above the tolerance. For 2,000 samples and a budget of 1,777, the minimum feasible tolerance is the 4,223rd smallest threshold, when finite.
+
+We ask when the next window can be certified **before it starts**. A paired simulation uses exactly the same controller history and the same tolerance. Opposite 0.1 pu changes produce 1,694 and 1,866 turn-ons, respectively. Neither branch resets the tolerance. This falsifies unconditional transfer for this policy and admissible set. The note separates a counting identity, conditional sufficient bounds and a numerical counterexample. A robust certificate covering the full operating domain remains open here.
+
+## 版本与引用
+
+这是一份可修订的公开研究记录。引用时请注明作者、标题、版本和所用 Git 提交的永久链接。欢迎提供更直接的先例或可复现的反例。
+
+本文不主张首次提出 ε 约束、次序统计量、切换次数约束或有限时间平均约束。这里的开通次数是理想模型中的事件数，无法单独证明器件损耗、热安全或实机可用性。
