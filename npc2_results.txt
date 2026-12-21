@@ -1,0 +1,31 @@
+E01 1 /1000 (2, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1) 7 certified x and L/L0 radius 1/100000
+E01 2 /1000 (2, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2) 8 certified x and L/L0 radius 1/100000
+E01 3 /1000 (2, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1) 6 certified x and L/L0 radius 1/100000
+E06 7/10 k=14 m= 1
+E06 17/20 k=14 m= 0
+E06 1 k=14 m= 2
+E04 max over two-point product (3, (Fraction(13, 10), Fraction(13, 10), Fraction(7, 10), Fraction(7, 10), Fraction(13, 10)))
+E04 endpoints fixed 2 2
+E04 fixed cover [(Fraction(7, 10), Fraction(17, 20), 2), (Fraction(17, 20), Fraction(1, 1), 2), (Fraction(1, 1), Fraction(13, 10), 2)]
+E04 continuous fixed domain covered by 3 closed intervals. Totals {2}
+Sharp finite-scenario constructions, exact cases: 300
+Full lexicographic words: exact agreement in 108 (N,B) cases
+Abstract R(11,7)= 15597
+Digits of R(2000,1777)= 1068
+fixed cover [(Fraction(7, 10), Fraction(17, 20), 2), (Fraction(17, 20), Fraction(1, 1), 2), (Fraction(1, 1), Fraction(13, 10), 2)]
+full product upper 3, boxes and max depth (17, 5)
+lower 3 ((11, 11, 11, 11, 14), (2, 0, 0, 0, 1))
+x_center*10^6,decision,gate 2166 1776 1775
+x_center*10^6,decision,gate 2196 1792 1791
+x_center*10^6,decision,gate 2204 1768 1767
+x_center*10^6,decision,gate 2212 1784 1783
+x_center*10^6,decision,gate 2214 1772 1771
+x_center*10^6,decision,gate 2222 1778 1778
+x_center*10^6,decision,gate 2230 1772 1771
+x_center*10^6,decision,gate 2258 1784 1784
+x_center*10^6,decision,gate 2264 1766 1766
+x_center*10^6,decision,gate 2268 1784 1784
+x_center*10^6,decision,gate 2276 1774 1774
+x_center*10^6,decision,gate 2318 1778 1778
+x_center*10^6,decision,gate 2322 1764 1764
+At least seven components in each of the two feasible sets, radius 1/10000000000
