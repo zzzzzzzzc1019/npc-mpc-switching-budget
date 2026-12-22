@@ -2,7 +2,15 @@
 
 **Can a three-level NPC rectifier certify its next-window switching budget?**
 
-[zzzzzzzzc1019](https://github.com/zzzzzzzzc1019) · Research note v0.1.0 · 开放问题、数学推导与反例
+[zzzzzzzzc1019](https://github.com/zzzzzzzzc1019) · 开放问题、数学推导与反例
+
+**最新研究札记 5 · [临界事件与数字容差的局部认证](note5/README.md)**
+
+同一电感带中的两个临界点从 20 拍持续至 46 拍，随后消失。第 49 拍，两个当拍开通数相同的动作产生了另一处临界点。附[短窗证据](note5/physical.md)、[抽象反例](note5/abstract.md)和[2,000 拍局部证书](note5/control.md)。完整电感域的事前预算保证仍然开放。
+
+前序记录 · [抽象分支极值](05-budget-geometry.md) · [物理前缀与连续电感](09-robust-windows.md) · [异步前缀](11-async.md) · [11 拍物理证书](12-physical.md)
+
+## 初始问题
 
 > 在一个 20 ms 窗口开始之前，仅根据此刻已经掌握的信息，能否证明既定的有限控制集预测控制器在接下来的 2,000 拍中，合计开通不超过 1,777 次？
 
