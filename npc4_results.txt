@@ -1,0 +1,111 @@
+=== npc4_async.py ===
+n=1 pairs checked: 2304
+n=2 pairs checked: 64
+toy: actual, artificial reset 3 6
+NPC prefix sizes, overlay, local R: [3, 4, 5] 6 201
+base, gaps, cuts, total: (1, 2400, 5) 2406
+
+=== npc4_physics.py ===
+x/0.001, worst, boxes, depth, nominal word: 1 7 110 11 20000111101
+x/0.001, worst, boxes, depth, nominal word: 2 8 11 5 20000011112
+x/0.001, worst, boxes, depth, nominal word: 4 5 16 6 20000001011
+Excluded: ell/0.1, eps endpoints x 1e5, min count: 13 0 98 8
+Excluded: ell/0.1, eps endpoints x 1e5, min count: 11 170 280 8
+ell cover size, max additional depth, max runs (whole,left,right): 76 1 [2, 1, 1]
+nominal and robust components: 2, 2
+robust inclusion: [0.00099,0.0014] and [0.0032,0.0417]
+k=5 pooled word cover: ['20002', '20001', '20000', '11000', '10100', '10010', '02000']
+N=2000 B=1777 uniform single-ell G11/R: 0.000519942202574
+micro-x, ell/0.1, radius exponent, decision, gate: 3000 7 9 1545 1545
+micro-x, ell/0.1, radius exponent, decision, gate: 3000 10 9 1540 1540
+micro-x, ell/0.1, radius exponent, decision, gate: 3000 13 9 1562 1562
+micro-x, ell/0.1, radius exponent, decision, gate: 2020 10 11 1838 1837
+
+=== npc4_grid.py ===
+70 1545 1545
+71 1542 1542
+72 1541 1541
+73 1578 1578
+74 1543 1543
+75 1529 1529
+76 1533 1532
+77 1522 1522
+78 1521 1520
+79 1549 1549
+80 1535 1535
+81 1538 1537
+82 1511 1510
+83 1515 1515
+84 1529 1528
+85 1539 1538
+86 1552 1552
+87 1530 1530
+88 1491 1491
+89 1496 1496
+90 1508 1506
+91 1546 1544
+92 1510 1510
+93 1504 1504
+94 1526 1525
+95 1529 1528
+96 1536 1536
+97 1524 1522
+98 1510 1508
+99 1538 1538
+100 1540 1540
+101 1532 1531
+102 1589 1588
+103 1548 1548
+104 1564 1563
+105 1534 1533
+106 1548 1547
+107 1522 1521
+108 1550 1548
+109 1536 1534
+110 1554 1553
+111 1544 1542
+112 1535 1535
+113 1551 1550
+114 1531 1530
+115 1570 1568
+116 1562 1560
+117 1546 1544
+118 1564 1564
+119 1556 1556
+120 1564 1562
+121 1518 1518
+122 1555 1554
+123 1575 1574
+124 1564 1563
+125 1545 1544
+126 1526 1524
+127 1561 1560
+128 1548 1547
+129 1538 1537
+130 1562 1562
+unresolved centers x100: []
+verified, min M, max M, over budget: 61 1491 1589 0
+
+=== npc4_attempt.py ===
+path cap 64 (26, 52)
+possible overspend 0 -
+proved 0 -
+
+=== npc4_screen.py ===
+0.00202 T1 cases, min, max, >1777, max fallbacks, peak |dv|: 1 1838 1838 1 0 3.974
+0.00202 T2 cases, min, max, >1777, max fallbacks, peak |dv|: 61 1782 1900 61 0 5.7262
+0.00202 T3_step cases, min, max, >1777, max fallbacks, peak |dv|: 1 1636 1636 0 2 3.5
+0.00202 T3_ramp cases, min, max, >1777, max fallbacks, peak |dv|: 1 1652 1652 0 0 4.2671
+0.00202 T3_small cases, min, max, >1777, max fallbacks, peak |dv|: 1 1445 1445 0 0 3.314
+0.00202 T4_lead cases, min, max, >1777, max fallbacks, peak |dv|: 1 1732 1732 0 0 5.9628
+0.00202 T4_lag cases, min, max, >1777, max fallbacks, peak |dv|: 1 1756 1756 0 0 4.163
+0.00202 T5 cases, min, max, >1777, max fallbacks, peak |dv|: 1 1132 1132 0 0 3.1484
+0.003 T1 cases, min, max, >1777, max fallbacks, peak |dv|: 1 1540 1540 0 0 4.4852
+0.003 T2 cases, min, max, >1777, max fallbacks, peak |dv|: 61 1491 1589 0 0 6.1402
+0.003 T3_step cases, min, max, >1777, max fallbacks, peak |dv|: 1 1302 1302 0 2 4.2673
+0.003 T3_ramp cases, min, max, >1777, max fallbacks, peak |dv|: 1 1299 1299 0 0 4.9771
+0.003 T3_small cases, min, max, >1777, max fallbacks, peak |dv|: 1 1084 1084 0 0 4.2673
+0.003 T4_lead cases, min, max, >1777, max fallbacks, peak |dv|: 1 1413 1413 0 0 6.5747
+0.003 T4_lag cases, min, max, >1777, max fallbacks, peak |dv|: 1 1413 1413 0 0 5.5997
+0.003 T5 cases, min, max, >1777, max fallbacks, peak |dv|: 1 828 828 0 0 4.0378
+
