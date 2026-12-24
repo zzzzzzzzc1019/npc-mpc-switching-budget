@@ -1,0 +1,24 @@
+K2 6772 Counter({'D': 25, 'K': 9}) 1574
+K3 15811 Counter({'D': 33, 'K': 30, 'pass': 3}) 3999
+cap436 3781 Counter({'D': 15}) 912
+narrow 2870 Counter({'D': 11}) 912
+stress 3781 Counter({'D': 15}) 912
+necessary final range 12760.597951387537 12762.04520141468
+necessary final range 12762.03529575116 12762.96814576576
+necessary final range 12762.809248148642 12763.465114946426
+path 1 peak 7.9457725804731 7.946161094014025 lower at 1539 total 3092 window 1569
+tracking RMSE display 2.347511136766189 2.3475528817915996
+excluded 23-bit closed cells [i,i+1] [127, 128, 129, 130, 131, 132, 133]
+path 2 peak 7.977133592797451 7.977196174731617 lower at 3926 total 3100 window 1569
+tracking RMSE display 2.3607692423519833 2.360811927968858
+at least 1421910 schedules for A
+necessary quarter-grid sets [[51043, 51044, 51045, 51046, 51047, 51048], [51049, 51050, 51051], [51052, 51053]]
+bank 26 3 [122] 2
+bank 24 0 [95, 153] 3
+bank 25 0 [95, 153] 3
+indistinguishable pair 12762.868751857846 12762.002126327347
+bank 24 6 [95, 153] 3
+bank 25 6 [95, 153] 3
+bank 26 6 [95, 153] 3
+bank 27 6 [117] 2
+verified; ticks per code 8711228593176024664662389950253266213273600000
