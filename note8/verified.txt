@@ -1,0 +1,17 @@
+Direct word/offset checks: 720 passed, seed 8071
+D, three fixed codes
+Best local bound over minimum-change nominal tables, cuts 3 (1348, 1585)
+K0, local contributions, local/global upper bounds: 2 [(1348, 1), (1585, 0)] 3 4
+independent (first J, updates): [(0, 2), (31, 3)] first infeasible J 54
+last witness cuts (924, 1401, 1638)
+Note 7 inner masks 1 [12837, 12715, 12820, 12770]
+Best local bound over minimum-change nominal tables, cuts 4 (587, 588, 1074)
+K0, local contributions, local/global upper bounds: 3 [(587, 0), (698, 1), (1283, 1)] 5 9
+independent (first J, updates): [(0, 3)] first infeasible J 31
+last witness cuts (557, 618, 1104)
+Note 7 inner masks 2 [12837, 12715, 12820, 12770, 12761]
+Best local bound over minimum-change nominal tables, cuts 6 (587, 588, 1074, 1892)
+K0, local contributions, local/global upper bounds: 4 [(587, 0), (698, 1), (1283, 2), (1745, 2)] 9 12
+independent (first J, updates): [(0, 4)] first infeasible J 31
+last witness cuts (557, 618, 1104, 1775)
+PASS
