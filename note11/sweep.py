@@ -37,8 +37,9 @@ def codes(low,high):
     h2=min(2*(A-d),3*(B-d),6*(C-d))
     lo=tuple(max(0,(x+U-1)//U) for x in (g0,g1,g2))
     hi=tuple(max(0,x//U+1) for x in (h0,h1,h2))
-    assert lo==hi and lo[0]>=lo[1]>=lo[2],(lo,hi)
-    return lo
+    assert lo[0]>=lo[1]>=lo[2] and hi[0]>=hi[1]>=hi[2]
+    assert all(a<=b for a,b in zip(lo,hi))
+    return lo,hi
 
 def peak(ms):
     M=z=sum(ms[:N])
@@ -61,15 +62,14 @@ def invert(rows,old):
     assert b<=B and (l<0 or a>B)
     return h,a,b
 
-def trial(q,trace=False):
+def trial(q):
     i,d,s,_,_,V,old,p=read()
     ms=old.copy()
     y=step(i,d,s,source()[0][0],V)[1]
     pl=max(p,max(y[0],-y[1]))
     ph=max(p,max(y[1],-y[0]))
     mse=(0,0)
-    rows=[]
-    path=[]
+    rows=[];outer=[]
     L,R=0,None
     for k,(e,ne,ref) in enumerate(source(),30):
         u,h=step(i,d,s,e,V)
@@ -87,21 +87,41 @@ def trial(q,trace=False):
         _,upper,t,m,z,se=min(G)
         assert all(upper<r[0] for r in G if r[2]!=t),(k,q)
         assert max(high)<10**60
-        cut=codes(low,high)
-        assert m==sum(x>q for x in cut)
+        cut,up=codes(low,high)
+        if cut!=up:
+            # All three common-mode states give the same unpenalised cost
+            # on the exactly zero-sum model. Resolve an isolated zero tie.
+            ceiling=min(b-n*q*U for a,b,j,n,_,_ in G)
+            tied=sorted((j,n) for a,b,j,n,_,_ in G if a-n*q*U<=ceiling)
+            if all(j in (0,13,26) for j,n in tied) and all(
+                    l==h or (l,h)==(0,1) for l,h in zip(cut,up)):
+                zero_m=tied[0][1]
+                cut=up=tuple(l if l==h else int(zero_m>i)
+                             for i,(l,h) in enumerate(zip(cut,up)))
+                assert sum(t>0 for t in cut)==zero_m
+                print('zero tie',q,k,s,tied,'cuts',cut,file=sys.stderr)
+        assert m==sum(x>q for x in cut)==sum(x>q for x in up)
         rows.append(cut)
+        outer.append(up)
         if m<3:L=max(L,cut[m])
         if m>0:R=cut[m-1]-1 if R is None else min(R,cut[m-1]-1)
         ms.append(m)
-        path.append(t)
         pl=max(pl,z[0],-z[1])
         ph=max(ph,z[1],-z[0])
         if k>=2000:mse=add(mse,se)
         i,d,s=u,h,t
-    if trace:return rows,ms,path
     assert L<=q and (R is None or R>=q)
     nxt,a,b=invert(rows,old)
     first=next((k for k,c in enumerate(rows,30) if sum(x>nxt for x in c)!=ms[k]),-1)
+    if rows!=outer:
+        # A tie far from q and the two proposal tests need not be resolved.
+        # Bound both cut arrays and require ALL quantities used below to agree.
+        assert (nxt,a,b)==invert(outer,old)
+        for y in (nxt,nxt-1):
+            assert all(sum(t>y for t in lo)==sum(t>y for t in hi)
+                       for lo,hi in zip(rows,outer))
+        assert L==max([0]+[c[m] for m,c in zip(ms[30:],outer) if m<3])
+        assert R==min((c[m-1]-1 for m,c in zip(ms[30:],outer) if m>0),default=None)
     M=peak(ms)
     assert (M<=B)==(nxt<=L)
     assert (first<0)==(L<=nxt and (R is None or nxt<=R))

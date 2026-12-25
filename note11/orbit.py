@@ -77,7 +77,7 @@ def win(row,price,tol):
     gap=min(x+j*price-a for x,j,k in row if k!=t)
     assert gap>2*tol
     return m,t,gap-2*tol
-def evaluate(q,scale,v=F(2,5)):
+def evaluate(q,scale,v=F(2,5),*,proposal=None):
     assert D%scale==0
     assert 0<v<=F(3,2)
     jv,den=v.numerator,v.denominator
@@ -88,20 +88,25 @@ def evaluate(q,scale,v=F(2,5)):
     low=max(low,abs(y)-10*rise(1))
     high=max(high,abs(y)+10*rise(1))
     hist=ON.copy();rows=[]
+    se=se_error=0
     gap=10**200
     for e,ne,r,b in sources():
         x,h=advance(x,h,a,e)
-        row=[];dv={}
+        row=[];dv={};sq={}
         for t,m in allow[a]:
             i,d=advance(x,h,t,ne)
             dif=[s-z for s,z in zip(i,r)]
             assert max(map(abs,dif+[d]))<10**5*D and 10*b<D
-            score=den*sum(z*z for z in dif)+jv*d*d
+            sq[t]=sum(z*z for z in dif)
+            score=den*sq[t]+jv*d*d
             row.append((6*score,m,t))
             dv[t]=d
         err=6*den*5*10**6*b*D
         m,a,g=win(row,q*unit,err)
         gap=min(gap,g)
+        if len(hist)>=2000:
+            se+=sq[a]
+            se_error+=5*10**6*b*D
         hist.append(m)
         low=max(low,abs(dv[a])-10*b)
         high=max(high,abs(dv[a])+10*b)
@@ -118,7 +123,7 @@ def evaluate(q,scale,v=F(2,5)):
             h.append(m)
         return peak(h),h
     # The search only proposes a boundary. The two neighbours below certify it.
-    l,r=-1,scale
+    l,r=(-1,scale) if proposal is None else (proposal-1,proposal)
     while r-l>1:
         mid=(l+r)//2
         if test(mid,False)[0]<=1777:r=mid
@@ -127,7 +132,11 @@ def evaluate(q,scale,v=F(2,5)):
     before=test(l,True)[0];after,alt=test(r,True)
     assert before>1777>=after
     first=next((k for k,(a,b) in enumerate(zip(hist,alt)) if a!=b),-1)
-    return peak(hist),r,before,after,first,low*10**9//D,(high*10**9+D-1)//D,gap*10**15//(den*D*D*10000*3)
+    out=peak(hist),r,before,after,first,low*10**9//D,(high*10**9+D-1)//D
+    if proposal is not None:
+        u=D*D*6000//10**12
+        return out+((se-se_error)//u,-(-(se+se_error)//u))
+    return out+(gap*10**15//(den*D*D*10000*3),)
 def orbit(scale,limit=128,v=F(2,5),start=F(1,200)):
     q=int(start*scale)
     seen={}
