@@ -1,6 +1,8 @@
 # 三电平 NPC 预测控制数学工作总索引
 
-[zzzzzzzzc1019](https://github.com/zzzzzzzzc1019) · [项目首页](README.md) · [第 11 篇及复算入口](note11/README.md)
+[zzzzzzzzc1019](https://github.com/zzzzzzzzc1019) · [项目首页](README.md) · [第 11 篇](note11/README.md) · [第 12 篇及复算入口](note12/README.md)
+
+**第 12 篇补充。** 开关权重的写入邻域与电感场景进入同一最坏损失。在已知终止区间的前提下，用邻域覆盖证明最优值，并给出[固定中心、等深有序树的二倍锐界与两个反例](note12/proof.md)。[整机对照](note12/experiment.md)单独报告，没有从有限场景推断连续域。
 
 最初的问题是如何为 10 kV、1 MW SST 前级选择中点权重和开通惩罚，使网侧电流、中点压差与开通代价取得合适折中。沿途出现了三个不同的最优值。读任何一条结论前，都应先确定它固定了什么。
 
