@@ -1,0 +1,9 @@
+block,code,bruteID,sourceID,rule,checkedSteps,firstDiffK,commandOK,gateOK,stateOK,verdictOK,verified
+P1,7054,20,24,run,4000,-1,1,1,1,1,1
+P1,7041,21,24,fullMatch,4000,-1,1,1,1,1,1
+P1,7057,22,24,fullMatch,4000,-1,1,1,1,1,1
+P1,7058,23,27,fallback,4000,-1,1,1,1,1,1
+P2,7054,32,28,run,4000,-1,1,1,1,1,1
+P2,7039,33,28,prefixFail,2567,2793,1,1,1,1,1
+P2,7055,34,28,prefixFail,2567,-1,1,1,1,1,1
+P2,7056,35,31,fallback,4000,-1,1,1,1,1,1
