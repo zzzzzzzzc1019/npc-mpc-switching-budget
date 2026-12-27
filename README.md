@@ -6,7 +6,11 @@
 
 **[数学工作总索引 · 从九组权重寻优到闭环预算与最小字典增补](MATH.md)**
 
-**最新研究札记 13 · [601 点的唯一最优权重，为什么在两点之间失效？](note13/README.md)**
+**最新研究札记 14 · [调权与给容差，何时能达到相同的 NPC 控制目标？](note14/README.md)**
+
+[两倍与三倍界的 NPC 取等构造](note14/sharp.md) · [几何判据](note14/dual.md) · [整窗参数反求](note14/loss.md) · [四目标与三项阈值](note14/four.md) · [S23 整机干预](note14/deadline.md)
+
+**研究札记 13 · [601 点的唯一最优权重，为什么在两点之间失效？](note13/README.md)**
 
 **[整机 52 次仿真与三条历史对照](note13/transfer.md)** · [八个容易漏掉的滑窗](note13/s23.md) · [两个工况要求方向相反的调节](note13/joint.md) · [降阶排名换位](note13/ranking.md) · [七段失效区间](note13/regions.md)
 
