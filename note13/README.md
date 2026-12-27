@@ -2,9 +2,23 @@
 
 [zzzzzzzzc1019](https://github.com/zzzzzzzzc1019) · [原模型](../note12/model.md) · [物理界与证明](proof.md) · [文献对照](prior.md) · [项目首页](../README.md)
 
+**新增的理论问题。** [网格无限加密为何仍会选错](sampling.md)给出两个按 D2 方程构造的短时域反例。[何时有限真实点能保留连续域最优值](support.md)把能否选对设计与能否算准最坏值分开。可用 [有理数不等式](limits.py) 和 [110 位直接前推](forward.py) 复核。构造专门改变了初态和外部输入，不能当作原工况下的实测结果。
+
 **研究结论。** 在一个三电平 NPC 降阶反馈模型内，同一组权重在 95,025 对候选、601 个电感比例的固定写入问题中唯一最优，却在相邻电感点之间分别违反开通预算和压差上限。在其中一个很窄的电感区间，能进一步证明，初始设计周围允许任意逐拍改写时，最小必要调节幅度为 6 码。在该幅度下，所有成功策略都必须在第 844 拍取指定值。这个时刻一拍的脉冲恰好足够。
 
 **English summary.** A uniquely optimal finite-grid NPC design fails both a switching-count test and a capacitor-imbalance test at distinct off-grid inductances. For one certified interval, a deviation of six integer price ticks is necessary and sufficient. Every feasible schedule within that radius must use the upper code at decision 844. A single pulse suffices. These are finite-horizon statements for the specified reduced model. They do not certify the full converter.
+
+### 从理论到最近一批仿真
+
+|问题|结果与复核入口|
+|---|---|
+|哪一组权重在指定条件下最优？|[95,025 对候选的分档与换位](ranking.md)。601 点时唯一最优为 0.90 / 7054，6001 点时为 1.05 / 7423。加入指定的连续内段中任一点，后者的第二名 1.05 / 7339 反超。|
+|在中间再加一个点足够吗？|[P04 的七个失效分支](regions.md)。601 点和 1201 点全部通过，6001 点有 7 次失败。给出这七点所属分支的两侧根和开闭性。|
+|整机上应选哪组参数？|[52 条新仿真、3 条对照与最少复核工况](transfer.md)。五组权重、七个共同工况、8 V 上限下，预算 1777 选 P05，1778 选 P03。|
+|只看两个整周期会漏掉什么？|[S23 的八个超限窗](s23.md)。一拍冻结重评分可减少一次开通，能否写回仍需仿真。|
+|为什么两次失效需要向相反方向调节？|[S19 与 S24 的分歧条件](joint.md)。给出排除区间、两个必要拍、十条保护轨迹和三次更新时间范围。没有把首个动作改变写成闭环恢复。|
+
+下文中 601 点原证明的间隔是严格下界。补充的排名表进一步确定第二档。电感域上的区间是局部证明，整机上的最优仅限共同测试集。
 
 ## 1　明确问题里的量词
 
