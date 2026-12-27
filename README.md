@@ -8,6 +8,8 @@
 
 **最新研究札记 14 · [调权与给容差，何时能达到相同的 NPC 控制目标？](note14/README.md)**
 
+[33 组整机复核](note14/confirm.md) · [两类方法各 22525 组公平选参](note14/closed.md) · [实数价格排除与双向复现](note14/continuous.md) · [容差最小整码修复与 11451 点检验](note14/refine.md)
+
 [两倍与三倍界的 NPC 取等构造](note14/sharp.md) · [几何判据](note14/dual.md) · [整窗参数反求](note14/loss.md) · [四目标与三项阈值](note14/four.md) · [S23 整机干预](note14/deadline.md)
 
 **研究札记 13 · [601 点的唯一最优权重，为什么在两点之间失效？](note13/README.md)**
