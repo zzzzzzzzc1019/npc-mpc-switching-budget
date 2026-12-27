@@ -18,6 +18,7 @@ zhang, chen · 2026-12-28 · [原报告 v1.0](../M2/report.md) · [原报告存�
 |对所有可能增加的点，怎样找出首次失去最优性的精确边界|[区间传播、分支覆盖、根的归属](proof.md)|
 |整机上哪种搜索在同样次数下胜出|[D2 等查询和计时对照](D2/README.md)|
 |什么时候可以复用失败，为什么相同调权会出现反向结果|[D2 前缀和差额分解](D2/transfer.md)|
+|同样四对权重、同样六个电感点，换模型是否改选|[24 对逐点对照](D2/transfer.md) · [复核程序](D2/paired_model.py)|
 
 ## 1　工程选择要分三个环节
 
@@ -90,6 +91,7 @@ python -B M2-extension/D2/replay.py
 python -B M2-extension/D2/cells.py
 python -B M2-extension/D2/repair.py
 python -B M2-extension/D2/selection.py
+python -B M2-extension/D2/paired_model.py
 ~~~
 
 完整重放还需下列六项。串行运行可能超过一天。前三项从旧快照重放继承的证据，第四项用整数逐个重建 [601 点](cover601.csv.gz) 与 [6001 点](cover6001.csv.gz) 的所有叶子。最后两项检查新增的完整竞争者、并列组和排除表。可将末尾的 0 1 改成 0 4、1 4、2 4、3 4 分片运行。分片全部通过才能覆盖对应表。
