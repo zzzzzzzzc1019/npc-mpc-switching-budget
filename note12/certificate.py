@@ -43,6 +43,7 @@ def solve(tab,r,work=False):
     assert all(0<=S[j]<=min(H[j-1],H[j]) for j in range(1,n))
     win=list(windows(L,R,F,r))
     t=min(win)[0]
+    assert all(v>=0 for v in F)
     # Integer scalarization with a proven larger radix than either secondary sum.
     radix=1+n+sum(H)
     alpha,beta=(1,radix) if work else (radix,1)
@@ -71,7 +72,15 @@ def solve(tab,r,work=False):
                 yield j;j=parent[j]
         return incoming,path,dp
     left,before,dp=left_dp(L,R,H,S,high)
-    if t==inf:
+    if t==0:
+        # Nonnegativity proves the lower bound without any blocking leaf.
+        # A single complete zero window is necessary and sufficient.
+        def option(x,a,b):
+            count,nodes=cost(range(a,b+1),H,S)
+            return alpha*count+beta*nodes,x,a,b
+        v,center,a,b=min(option(x,a,b) for z,x,_,a,b in win if z==0)
+        chosen=list(range(a,b+1))
+    elif t==inf:
         v,end=min((dp[i],i) for i in high if R[i]+r>=R[-1]-r)
         chosen=sorted(before(end)); center=None
     else:
@@ -93,7 +102,7 @@ def solve(tab,r,work=False):
     assert alpha*pair[0]+beta*pair[1]==v<inf
     assert len(set(chosen))==len(chosen)
     # Unknown entries may all be excellent for the lower bound, or all fail for the upper.
-    lo=[-1]*n;up=[inf]*n
+    lo=[0]*n;up=[inf]*n
     for i in chosen:lo[i]=up[i]=F[i]
     assert min(windows(L,R,lo,r))[0]==min(windows(L,R,up,r))[0]==t
     if center is not None:assert max(up[i] for i in range(n) if R[i]>=center-r and L[i]<=center+r)==t
@@ -105,7 +114,7 @@ def brute(tab,r):
     opts=[]
     for mask in range(1<<len(L)):
         c=[i for i in range(len(L)) if mask>>i&1]
-        if not all(any(a<=i<=b and F[i]>=t for i in c) for a,b in g):continue
+        if t>0 and not all(any(a<=i<=b and F[i]>=t for i in c) for a,b in g):continue
         if t<inf and not any(all(i in c and F[i]<=t for i in range(a,b+1)) for a,b in g):continue
         # Separate counts of occupied nodes, split depth = number of common scores.
         work=0
@@ -119,6 +128,7 @@ def brute(tab,r):
     assert solve(tab,r)[2]==min(opts)
     assert solve(tab,r,True)[2]==min(opts,key=lambda z:z[::-1])
 def test():
+    assert solve(([0,1],[0,1],[2,2],[0,1],[0,1]),0)==(0,0,(1,2),[0])
     count=0
     for n in range(1,7):
         for widths in ([1]*n,[1+i%3 for i in range(n)]):
