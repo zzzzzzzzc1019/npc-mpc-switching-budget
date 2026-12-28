@@ -1,0 +1,8 @@
+opposite corner pair: {'n': 6001, 'same': 584, 'maxOpen': 1773, 'peak9': 7799379090, 'largestUpper12': 5097923282586, 'e4max': 7035, 'nSlow': 13}
+all other baseline scenarios: {'n': 6000, 'same': 6000, 'maxOpen': 1773, 'peak9': 7799379090, 'largestUpper12': 5121982032991, 'e4max': 7018, 'nSlow': 17}
+left pair: {'n': 6001, 'same': 3858, 'maxOpen': 1773, 'peak9': 7799379090, 'largestUpper12': 5166566769795, 'e4max': 7038, 'nSlow': 28}
+(1046755, 7422) versus B at e4=7048: first split k=2223, prefix M=1571, D9<=7799379090, partial upper12=545136480884
+(1050133, 7424) versus B at e4=7048: first split k=831, prefix M=643, D9<=7799379090, partial upper12=0
+This excludes every two-piece cover using single-scenario command-prefix certificates and the stated checks.
+One and two witness thresholds in units 1e-12 MSE: (5097873124487, 5097873124488), (5108182939952, 5108182939953).
+39 incompatible pairs confirmed. Largest prefix upper12=4812343360240.

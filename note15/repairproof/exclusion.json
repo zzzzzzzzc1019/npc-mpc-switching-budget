@@ -1,0 +1,20 @@
+{
+  "v6": 1063000,
+  "weight_lower_closed": "0.007318339087415618",
+  "weight_upper_closed": "0.007411875643913443",
+  "first_integer": 7319,
+  "last_integer": 7411,
+  "target_codes": 88,
+  "witnesses": 7,
+  "target_perturbation_lower_q": "43.875643913443",
+  "prefix_decisions": 18924,
+  "rectangle_v6": [
+    1062868,
+    1063035
+  ],
+  "rectangle_q": [
+    7324,
+    7411
+  ],
+  "rectangle_integer_pairs": 14784
+}

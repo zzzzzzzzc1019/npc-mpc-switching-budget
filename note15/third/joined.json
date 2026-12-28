@@ -1,0 +1,9 @@
+{
+  "G_double_size": 60003,
+  "continuous_repair": "beta - 7368, attained at beta",
+  "lower_code_ceil_fails": 7413,
+  "integer_repair_at_least": 46,
+  "both_extras_at_7414": true,
+  "larger_grid": "Only lower bounds transfer to the superset",
+  "integer_repair_exact": 46
+}

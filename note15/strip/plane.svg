@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 670" width="1060" height="670" role="img" aria-labelledby="title desc">
+<title id="title">D2 reduced NPC model. Exact local worst-case loss partition.</title>
+<desc id="desc">Two oblique decision boundaries and a vertical tie at v=1.049981911948 divide the rectangle into four levels. There are 71 writable optimal pairs at q=7392.</desc>
+<rect width="1060" height="670" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#142839">
+<text x="42.00" y="43.00" font-size="26" font-weight="700" fill="#142839" text-anchor="start">Which weight pairs minimize the worst-case current error?</text>
+<text x="42.00" y="72.00" font-size="16" font-weight="400" fill="#4d667b" text-anchor="start">Fixed initial state   /   6,001 inductance ratios   /   2,001 switching windows per run</text>
+<polygon points="84.000,492.000 90.080,492.000 710.200,97.652 710.200,97.200 84.000,97.200" fill="#fae4c0"/>
+<polygon points="528.964,492.000 710.200,492.000 710.200,407.379" fill="#f3c8c3"/>
+<polygon points="90.080,492.000 528.964,492.000 598.054,459.741 598.054,168.968" fill="#bce8db"/>
+<polygon points="598.054,459.741 710.200,407.379 710.200,97.652 598.054,168.968" fill="#e9d2f8"/>
+<path d="M90.200 492.000 L90.200 97.200" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="90.20" y="515.00" font-size="15" font-weight="400" fill="#455669" text-anchor="middle">-100</text>
+<path d="M214.200 492.000 L214.200 97.200" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="214.20" y="515.00" font-size="15" font-weight="400" fill="#455669" text-anchor="middle">-80</text>
+<path d="M338.200 492.000 L338.200 97.200" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="338.20" y="515.00" font-size="15" font-weight="400" fill="#455669" text-anchor="middle">-60</text>
+<path d="M462.200 492.000 L462.200 97.200" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="462.20" y="515.00" font-size="15" font-weight="400" fill="#455669" text-anchor="middle">-40</text>
+<path d="M586.200 492.000 L586.200 97.200" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="586.20" y="515.00" font-size="15" font-weight="400" fill="#455669" text-anchor="middle">-20</text>
+<path d="M710.200 492.000 L710.200 97.200" stroke="#ffffff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="710.20" y="515.00" font-size="15" font-weight="400" fill="#455669" text-anchor="middle">0</text>
+<path d="M84.000 492.000 L710.200 492.000" stroke="#fff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="74.00" y="497.00" font-size="15" font-weight="400" fill="#455669" text-anchor="end">0.0</text>
+<path d="M84.000 436.000 L710.200 436.000" stroke="#fff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="74.00" y="441.00" font-size="15" font-weight="400" fill="#455669" text-anchor="end">0.1</text>
+<path d="M84.000 380.000 L710.200 380.000" stroke="#fff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="74.00" y="385.00" font-size="15" font-weight="400" fill="#455669" text-anchor="end">0.2</text>
+<path d="M84.000 324.000 L710.200 324.000" stroke="#fff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="74.00" y="329.00" font-size="15" font-weight="400" fill="#455669" text-anchor="end">0.3</text>
+<path d="M84.000 268.000 L710.200 268.000" stroke="#fff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="74.00" y="273.00" font-size="15" font-weight="400" fill="#455669" text-anchor="end">0.4</text>
+<path d="M84.000 212.000 L710.200 212.000" stroke="#fff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="74.00" y="217.00" font-size="15" font-weight="400" fill="#455669" text-anchor="end">0.5</text>
+<path d="M84.000 156.000 L710.200 156.000" stroke="#fff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="74.00" y="161.00" font-size="15" font-weight="400" fill="#455669" text-anchor="end">0.6</text>
+<path d="M84.000 100.000 L710.200 100.000" stroke="#fff" stroke-width="0.7" stroke-dasharray="none" fill="none"/>
+<text x="74.00" y="105.00" font-size="15" font-weight="400" fill="#455669" text-anchor="end">0.7</text>
+<path d="M84.000 492.000 L710.200 492.000" stroke="#586a74" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<path d="M710.200 492.000 L710.200 97.200" stroke="#586a74" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<path d="M710.200 97.200 L84.000 97.200" stroke="#586a74" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<path d="M84.000 97.200 L84.000 492.000" stroke="#586a74" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<path d="M90.080 492.000 L710.200 97.652" stroke="#125054" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<path d="M528.964 492.000 L710.200 407.379" stroke="#125054" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<path d="M598.054 459.741 L598.054 168.968" stroke="#65378c" stroke-width="2.1" stroke-dasharray="5 4" fill="none"/>
+<text x="38.00" y="301.00" font-size="19" font-weight="700" fill="#142839" text-anchor="middle">q</text>
+<text x="37.00" y="324.00" font-size="13" font-weight="400" fill="#142839" text-anchor="middle">−7392</text>
+<text x="397.00" y="548.00" font-size="17" font-weight="700" fill="#142839" text-anchor="middle">Midpoint code offset   10⁶ v − 1,050,000</text>
+<text x="263.80" y="228.80" font-size="23" font-weight="700" fill="#203542" text-anchor="middle">A</text>
+<text x="431.20" y="385.60" font-size="23" font-weight="700" fill="#203542" text-anchor="middle">C</text>
+<text x="654.40" y="307.20" font-size="23" font-weight="700" fill="#203542" text-anchor="middle">D</text>
+<text x="654.40" y="472.40" font-size="23" font-weight="700" fill="#203542" text-anchor="middle">B′</text>
+<text x="742.00" y="120.00" font-size="19" font-weight="700" fill="#142839" text-anchor="start">Worst MSE  (A²)</text>
+<rect x="742" y="142" width="19" height="19" rx="2" fill="#bce8db"/>
+<text x="770.00" y="157.00" font-size="17" font-weight="400" fill="#142839" text-anchor="start">C     5.120208   minimum</text>
+<rect x="742" y="180" width="19" height="19" rx="2" fill="#e9d2f8"/>
+<text x="770.00" y="195.00" font-size="17" font-weight="400" fill="#142839" text-anchor="start">D     5.121439</text>
+<rect x="742" y="218" width="19" height="19" rx="2" fill="#fae4c0"/>
+<text x="770.00" y="233.00" font-size="17" font-weight="400" fill="#142839" text-anchor="start">A     5.143273</text>
+<rect x="742" y="256" width="19" height="19" rx="2" fill="#f3c8c3"/>
+<text x="770.00" y="271.00" font-size="17" font-weight="400" fill="#142839" text-anchor="start">B′    5.189054</text>
+<path d="M742.000 301.000 L1019.000 301.000" stroke="#dae2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="742.00" y="334.00" font-size="18" font-weight="700" fill="#142839" text-anchor="start">Boundary plants</text>
+<text x="742.00" y="365.00" font-size="16" font-weight="400" fill="#314e5a" text-anchor="start">Upper   0.7013   ·   k = 1347</text>
+<text x="742.00" y="395.00" font-size="16" font-weight="400" fill="#314e5a" text-anchor="start">Lower   0.7041   ·   k = 2427</text>
+<text x="742.00" y="425.00" font-size="16" font-weight="400" fill="#314e5a" text-anchor="start">Vertical 0.7002   ·   k = 3221</text>
+<text x="742.00" y="455.00" font-size="16" font-weight="400" fill="#314e5a" text-anchor="start">Floor     0.7052   ·   all pairs</text>
+<text x="742.00" y="496.00" font-size="15" font-weight="400" fill="#142839" text-anchor="start">The tie on the vertical edge</text>
+<text x="742.00" y="517.00" font-size="15" font-weight="400" fill="#142839" text-anchor="start">belongs to D. See the proof.</text>
+<path d="M90.200 492.000 L524.200 492.000" stroke="#008065" stroke-width="6" stroke-dasharray="none" fill="none"/>
+<circle cx="90.20" cy="492" r="5.2" fill="#008065"/>
+<circle cx="524.20" cy="492" r="5.2" fill="#008065"/>
+<rect x="40" y="575" width="980" height="74" rx="9" fill="#edf4f6"/>
+<text x="59.00" y="604.00" font-size="18" font-weight="700" fill="#142839" text-anchor="start">Integer q = 7392    •    71 minimizing codes from 1,049,900 through 1,049,970</text>
+<text x="59.00" y="631.00" font-size="16" font-weight="400" fill="#9a392d" text-anchor="start">All these pairs exceed the switching budget at an added inductance ratio of 1.29567.</text>
+</g>
+</svg>

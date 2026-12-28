@@ -1,0 +1,24 @@
+{
+  "new_MSE12": [
+    5097861546048,
+    5097861546049
+  ],
+  "lower_strip_MSE12": [
+    5097873124487,
+    5097873124488
+  ],
+  "upper_strip_MSE12": [
+    5154236974586,
+    5154236974587
+  ],
+  "gap12": 11578438,
+  "other_opposite_prefix_upper12": 5091948188407,
+  "special_e4": 7035,
+  "top_left_split_k": 2369,
+  "prefix_M": 1583,
+  "prefix_Dhi9": 7799379090,
+  "prefix_MSEhi12": 885982651989,
+  "R1_min_witnesses": 1,
+  "R2_min_witnesses": 2,
+  "other_peak_e4": 7010
+}

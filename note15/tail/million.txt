@@ -1,0 +1,28 @@
+v>=1000000; RMSE<=2.27; lock=False
+k=30 visits=1 alive=3 V=1 M=0 R=0 lock=0 time=0.00
+k=100 visits=7691 alive=255 V=1 M=0 R=0 lock=0 time=2.16
+k=200 visits=57320 alive=793 V=1 M=0 R=0 lock=0 time=9.23
+k=300 visits=175187 alive=1623 V=14 M=0 R=0 lock=0 time=25.39
+k=400 visits=401025 alive=2839 V=14 M=0 R=0 lock=0 time=60.63
+k=500 visits=728313 alive=3765 V=21 M=0 R=0 lock=0 time=116.67
+k=600 visits=1154949 alive=4778 V=21 M=0 R=0 lock=0 time=194.85
+k=700 visits=1714326 alive=6752 V=21 M=0 R=0 lock=0 time=303.98
+k=800 visits=2457322 alive=8098 V=21 M=0 R=0 lock=0 time=441.34
+k=900 visits=3335279 alive=9466 V=21 M=0 R=0 lock=0 time=605.62
+k=1000 visits=4358364 alive=11135 V=21 M=0 R=0 lock=0 time=789.31
+k=1100 visits=5650837 alive=15027 V=21 M=0 R=0 lock=0 time=1036.53
+k=1200 visits=7297732 alive=17511 V=21 M=378 R=0 lock=0 time=1322.74
+k=1300 visits=9165842 alive=20817 V=21 M=1086 R=0 lock=0 time=1631.57
+k=1400 visits=11366447 alive=23351 V=21 M=1458 R=0 lock=0 time=1994.06
+k=1500 visits=13817611 alive=25773 V=21 M=1731 R=0 lock=0 time=2411.40
+k=1600 visits=16522633 alive=28617 V=21 M=2220 R=0 lock=0 time=2859.10
+k=1700 visits=19585303 alive=32013 V=21 M=2502 R=0 lock=0 time=3358.27
+k=1800 visits=22879766 alive=33938 V=21 M=2926 R=0 lock=0 time=3868.31
+k=1900 visits=26386552 alive=36396 V=21 M=3118 R=0 lock=0 time=4387.65
+k=1999 visits=30177866 alive=39826 V=21 M=3275 R=0 lock=0 time=4912.74
+k=2000 visits=30217692 alive=3051 V=21 M=3275 R=36796 lock=0 time=4917.78
+k=2100 visits=30386432 alive=1263 V=21 M=3275 R=38766 lock=0 time=4945.83
+k=2200 visits=30447701 alive=153 V=21 M=3275 R=39901 lock=0 time=4956.43
+k=2300 visits=30453499 alive=5 V=21 M=3275 R=40054 lock=0 time=4957.50
+k=2355 visits=30453733 alive=0 V=21 M=3275 R=40061 lock=0 time=4957.54
+ALL EXCLUDED v>=1000000

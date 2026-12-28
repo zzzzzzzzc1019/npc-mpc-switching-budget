@@ -1,0 +1,32 @@
+{
+  "v6": 1049945,
+  "q": 7392,
+  "first_e4": 7000,
+  "last_e4": 13000,
+  "n": 6001,
+  "status": "pass",
+  "failed": 0,
+  "undecided": 0,
+  "first_failure_e4": null,
+  "first_unknown_e4": null,
+  "max_M": 1771,
+  "first_maxM_e4": 12793,
+  "peak_D12": [
+    7799379089643,
+    7799379089644
+  ],
+  "peak_MSE12": [
+    5120208054779,
+    5120208054780
+  ],
+  "peak_MSE_possible_e4": [
+    7052
+  ],
+  "unique_worst_MSE": true,
+  "upper_other_MSE12": 5114426338216,
+  "direct_rechecks": {
+    "margin_or_range": 23,
+    "hard_boundary": 0,
+    "max_mse": 1
+  }
+}
