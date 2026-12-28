@@ -1,0 +1,39 @@
+axis=0 strict_upper_2002_mA=136878
+axis=1 strict_upper_2002_mA=45514
+axis=2 strict_upper_2002_mA=43910
+axis=3 strict_upper_2002_mA=212654
+axis=4 strict_upper_2002_mA=132046
+axis=5 strict_upper_2002_mA=28452
+axis=6 strict_upper_2002_mA=9610
+axis=7 strict_upper_2002_mA=109055
+axis=8 strict_upper_2002_mA=111044
+axis=9 strict_upper_2002_mA=30013
+axis=10 strict_upper_2002_mA=128381
+axis=11 strict_upper_2002_mA=215071
+microBox=0_100000000_100000_150000 mode=2 jobs=5 threshold=3253843431 U_nA=2328749103
+k=0 live=3 shadow=3 visits=1 shadowVisits=1 peak=3 shadowPeak=3 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=0.066
+k=100 live=2496 shadow=2496 visits=80863 shadowVisits=80863 peak=2496 shadowPeak=2496 voltage=196 budget=0 sse=0 early=0 first=-1 seconds=0.465
+k=200 live=10035 shadow=10035 visits=672700 shadowVisits=672700 peak=10035 shadowPeak=10035 voltage=563 budget=0 sse=0 early=0 first=-1 seconds=2.389
+k=300 live=20406 shadow=20406 visits=2130494 shadowVisits=2130494 peak=20406 shadowPeak=20406 voltage=1198 budget=0 sse=0 early=0 first=-1 seconds=3.956
+k=400 live=34764 shadow=34764 visits=4882186 shadowVisits=4882186 peak=34764 shadowPeak=34764 voltage=2243 budget=0 sse=0 early=0 first=-1 seconds=6.959
+k=500 live=50104 shadow=50104 visits=9077920 shadowVisits=9077920 peak=50104 shadowPeak=50104 voltage=4084 budget=0 sse=0 early=0 first=-1 seconds=12.847
+k=600 live=67817 shadow=67817 visits=15013363 shadowVisits=15013363 peak=67817 shadowPeak=67817 voltage=6158 budget=0 sse=0 early=0 first=-1 seconds=22.221
+k=700 live=90100 shadow=90100 visits=22870025 shadowVisits=22870025 peak=90100 shadowPeak=90100 voltage=8353 budget=0 sse=0 early=0 first=-1 seconds=33.504
+k=800 live=109689 shadow=109689 visits=32870086 shadowVisits=32870086 peak=109689 shadowPeak=109689 voltage=12042 budget=0 sse=0 early=0 first=-1 seconds=48.587
+k=900 live=131512 shadow=131512 visits=44950379 shadowVisits=44950379 peak=131512 shadowPeak=131512 voltage=15784 budget=0 sse=0 early=0 first=-1 seconds=69.544
+k=1000 live=155327 shadow=155327 visits=59187000 shadowVisits=59187000 peak=155327 shadowPeak=155327 voltage=18974 budget=0 sse=0 early=0 first=-1 seconds=90.026
+k=1100 live=179231 shadow=179231 visits=75990945 shadowVisits=75990945 peak=179231 shadowPeak=179231 voltage=23293 budget=0 sse=0 early=0 first=-1 seconds=114.436
+k=1200 live=202620 shadow=202620 visits=95016943 shadowVisits=95016943 peak=202620 shadowPeak=202620 voltage=29584 budget=0 sse=0 early=0 first=-1 seconds=148.016
+k=1300 live=222343 shadow=222343 visits=116148940 shadowVisits=116148940 peak=222343 shadowPeak=222343 voltage=39692 budget=0 sse=0 early=0 first=-1 seconds=184.463
+k=1400 live=252845 shadow=252845 visits=139934216 shadowVisits=139934216 peak=252845 shadowPeak=252845 voltage=43304 budget=0 sse=0 early=2 first=1400 seconds=222.495
+k=1500 live=263937 shadow=263937 visits=166040825 shadowVisits=166040825 peak=267213 shadowPeak=267213 voltage=51454 budget=0 sse=0 early=11964 first=1400 seconds=268.186
+k=1600 live=272352 shadow=272352 visits=193064566 shadowVisits=193064566 peak=272458 shadowPeak=272458 voltage=64809 budget=0 sse=0 early=22874 first=1400 seconds=311.666
+k=1700 live=285750 shadow=285750 visits=220449045 shadowVisits=220449045 peak=285750 shadowPeak=285750 voltage=67853 budget=0 sse=0 early=42343 first=1400 seconds=340.384
+k=1800 live=298208 shadow=298208 visits=249840972 shadowVisits=249840972 peak=298208 shadowPeak=298208 voltage=73964 budget=0 sse=0 early=56805 first=1400 seconds=374.441
+k=1900 live=320436 shadow=320436 visits=280881187 shadowVisits=280881187 peak=320436 shadowPeak=320436 voltage=77916 budget=0 sse=0 early=63520 first=1400 seconds=417.436
+k=1999 live=310832 shadow=310832 visits=313432130 shadowVisits=313432130 peak=336243 shadowPeak=336243 voltage=79512 budget=0 sse=0 early=103659 first=1400 seconds=458.388
+k=2000 live=311101 shadow=311101 visits=313742962 shadowVisits=313742962 peak=336243 shadowPeak=336243 voltage=79512 budget=0 sse=0 early=103659 first=1400 seconds=458.755
+k=2100 live=35655 shadow=35655 visits=331214789 shadowVisits=331214789 peak=336243 shadowPeak=336243 voltage=79834 budget=0 sse=292249 early=103659 first=1400 seconds=482.489
+k=2200 live=12 shadow=12 visits=331949300 shadowVisits=331949300 peak=336243 shadowPeak=336243 voltage=79839 budget=0 sse=328564 early=103659 first=1400 seconds=483.642
+k=2220 live=0 shadow=0 visits=331949382 shadowVisits=331949382 peak=336243 shadowPeak=336243 voltage=79839 budget=0 sse=328576 early=103659 first=1400 seconds=483.644
+EXCLUDED microBox=0_100000000_100000_150000

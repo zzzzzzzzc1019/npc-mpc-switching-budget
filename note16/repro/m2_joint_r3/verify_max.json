@@ -1,0 +1,33 @@
+{
+ "lower": {
+  "7": 0
+ },
+ "upper": [
+  {
+   "visits": 340,
+   "leaves": 5
+  },
+  {
+   "visits": 328,
+   "leaves": 6
+  },
+  {
+   "visits": 387,
+   "leaves": 8
+  }
+ ],
+ "band_to_first_failure": [
+  {
+   "ell": 7,
+   "passed": 180
+  },
+  {
+   "ell": 10,
+   "passed": 180
+  },
+  {
+   "ell": 13,
+   "passed": 180
+  }
+ ]
+}

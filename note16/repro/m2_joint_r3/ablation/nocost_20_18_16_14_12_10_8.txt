@@ -1,0 +1,1 @@
+Compare=False length=16 rates=20,18,16,14,12,10,8 v=0..10 q=200..250 nodes=29898106 sum=0 seconds=1.625

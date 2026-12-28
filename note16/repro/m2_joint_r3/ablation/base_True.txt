@@ -1,0 +1,1 @@
+Compare=True n=16 rate=20 90..100 225..250 count=13/125, nodes=4205994, seconds=10.318, sum=35840

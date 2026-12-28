@@ -1,0 +1,322 @@
+{
+ "seeds": [
+  {
+   "iv": 444340,
+   "iw": 17063,
+   "scenarios": [
+    {
+     "ell": 1.0,
+     "M": 888,
+     "Dlo_nV": 15754980057,
+     "Dhi_nV": 15754980058,
+     "Rlo_nA": 2171581472,
+     "Rhi_nA": 2171581473,
+     "pass_upper": false,
+     "rel_ticks": 38473987,
+     "binding_k": 292,
+     "fail": true
+    },
+    {
+     "ell": 0.7,
+     "M": 1073,
+     "Dlo_nV": 16072103878,
+     "Dhi_nV": 16072103879,
+     "Rlo_nA": 2920035896,
+     "Rhi_nA": 2920035897,
+     "pass_upper": false,
+     "rel_ticks": 23469883,
+     "binding_k": 978,
+     "fail": true
+    },
+    {
+     "ell": 1.3,
+     "M": 845,
+     "Dlo_nV": 14995288073,
+     "Dhi_nV": 14995288074,
+     "Rlo_nA": 1784105601,
+     "Rhi_nA": 1784105602,
+     "pass_upper": false,
+     "rel_ticks": 239537089,
+     "binding_k": 429,
+     "fail": true
+    }
+   ],
+   "feasible": false,
+   "relative_ticks": 23469883,
+   "integer_radii": [
+    10,
+    0
+   ]
+  },
+  {
+   "iv": 444340,
+   "iw": 8531,
+   "scenarios": [
+    {
+     "ell": 1.0,
+     "M": 1353,
+     "Dlo_nV": 9720181019,
+     "Dhi_nV": 9720181020,
+     "Rlo_nA": 1578575266,
+     "Rhi_nA": 1578575267,
+     "pass_upper": false,
+     "rel_ticks": 589402197,
+     "binding_k": 1184,
+     "fail": true
+    },
+    {
+     "ell": 0.7,
+     "M": 1424,
+     "Dlo_nV": 9900676722,
+     "Dhi_nV": 9900676723,
+     "Rlo_nA": 2377586006,
+     "Rhi_nA": 2377586007,
+     "pass_upper": false,
+     "rel_ticks": 374307057,
+     "binding_k": 929,
+     "fail": true
+    },
+    {
+     "ell": 1.3,
+     "M": 1454,
+     "Dlo_nV": 9883754555,
+     "Dhi_nV": 9883754556,
+     "Rlo_nA": 1233081245,
+     "Rhi_nA": 1233081246,
+     "pass_upper": false,
+     "rel_ticks": 193743613,
+     "binding_k": 1299,
+     "fail": true
+    }
+   ],
+   "feasible": false,
+   "relative_ticks": 193743613,
+   "integer_radii": [
+    86,
+    1
+   ]
+  },
+  {
+   "iv": 888680,
+   "iw": 8531,
+   "scenarios": [
+    {
+     "ell": 1.0,
+     "M": 1449,
+     "Dlo_nV": 7140420247,
+     "Dhi_nV": 7140420248,
+     "Rlo_nA": 1529786952,
+     "Rhi_nA": 1529786953,
+     "pass_upper": true,
+     "rel_ticks": 726238525,
+     "binding_k": 766,
+     "fail": false
+    },
+    {
+     "ell": 0.7,
+     "M": 1499,
+     "Dlo_nV": 7661271364,
+     "Dhi_nV": 7661271365,
+     "Rlo_nA": 2353817914,
+     "Rhi_nA": 2353817915,
+     "pass_upper": true,
+     "rel_ticks": 175901686,
+     "binding_k": 1655,
+     "fail": false
+    },
+    {
+     "ell": 1.3,
+     "M": 1574,
+     "Dlo_nV": 6370050931,
+     "Dhi_nV": 6370050932,
+     "Rlo_nA": 1197439267,
+     "Rhi_nA": 1197439268,
+     "pass_upper": true,
+     "rel_ticks": 36980477,
+     "binding_k": 2582,
+     "fail": false
+    }
+   ],
+   "feasible": true,
+   "relative_ticks": 36980477,
+   "integer_radii": [
+    32,
+    0
+   ]
+  },
+  {
+   "iv": 888680,
+   "iw": 17063,
+   "scenarios": [
+    {
+     "ell": 1.0,
+     "M": 937,
+     "Dlo_nV": 11824413611,
+     "Dhi_nV": 11824413612,
+     "Rlo_nA": 2062387612,
+     "Rhi_nA": 2062387613,
+     "pass_upper": false,
+     "rel_ticks": 71274053,
+     "binding_k": 1732,
+     "fail": true
+    },
+    {
+     "ell": 0.7,
+     "M": 1133,
+     "Dlo_nV": 10982120485,
+     "Dhi_nV": 10982120486,
+     "Rlo_nA": 2911542205,
+     "Rhi_nA": 2911542206,
+     "pass_upper": false,
+     "rel_ticks": 62818432,
+     "binding_k": 2702,
+     "fail": true
+    },
+    {
+     "ell": 1.3,
+     "M": 907,
+     "Dlo_nV": 10865666396,
+     "Dhi_nV": 10865666397,
+     "Rlo_nA": 1736939835,
+     "Rhi_nA": 1736939836,
+     "pass_upper": false,
+     "rel_ticks": 72692414,
+     "binding_k": 153,
+     "fail": true
+    }
+   ],
+   "feasible": false,
+   "relative_ticks": 62818432,
+   "integer_radii": [
+    55,
+    1
+   ]
+  },
+  {
+   "iv": 1777360,
+   "iw": 8531,
+   "scenarios": [
+    {
+     "ell": 1.0,
+     "M": 1659,
+     "Dlo_nV": 5459077060,
+     "Dhi_nV": 5459077061,
+     "Rlo_nA": 1541242144,
+     "Rhi_nA": 1541242145,
+     "pass_upper": true,
+     "rel_ticks": 235749752,
+     "binding_k": 170,
+     "fail": false
+    },
+    {
+     "ell": 0.7,
+     "M": 1655,
+     "Dlo_nV": 5480249903,
+     "Dhi_nV": 5480249904,
+     "Rlo_nA": 2328749102,
+     "Rhi_nA": 2328749103,
+     "pass_upper": true,
+     "rel_ticks": 100481588,
+     "binding_k": 526,
+     "fail": false
+    },
+    {
+     "ell": 1.3,
+     "M": 1751,
+     "Dlo_nV": 5114109771,
+     "Dhi_nV": 5114109772,
+     "Rlo_nA": 1169018650,
+     "Rhi_nA": 1169018651,
+     "pass_upper": true,
+     "rel_ticks": 341422596,
+     "binding_k": 2664,
+     "fail": false
+    }
+   ],
+   "feasible": true,
+   "relative_ticks": 100481588,
+   "integer_radii": [
+    178,
+    0
+   ]
+  },
+  {
+   "iv": 1777360,
+   "iw": 17063,
+   "scenarios": [
+    {
+     "ell": 1.0,
+     "M": 1100,
+     "Dlo_nV": 8169987816,
+     "Dhi_nV": 8169987817,
+     "Rlo_nA": 1977796138,
+     "Rhi_nA": 1977796139,
+     "pass_upper": false,
+     "rel_ticks": 141007671,
+     "binding_k": 2869,
+     "fail": true
+    },
+    {
+     "ell": 0.7,
+     "M": 1243,
+     "Dlo_nV": 8309158163,
+     "Dhi_nV": 8309158164,
+     "Rlo_nA": 2952022038,
+     "Rhi_nA": 2952022039,
+     "pass_upper": false,
+     "rel_ticks": 97302143,
+     "binding_k": 68,
+     "fail": true
+    },
+    {
+     "ell": 1.3,
+     "M": 1047,
+     "Dlo_nV": 8091846761,
+     "Dhi_nV": 8091846762,
+     "Rlo_nA": 1575781092,
+     "Rhi_nA": 1575781093,
+     "pass_upper": false,
+     "rel_ticks": 1482505,
+     "binding_k": 2201,
+     "fail": true
+    }
+   ],
+   "feasible": false,
+   "relative_ticks": 1482505,
+   "integer_radii": [
+    2,
+    0
+   ]
+  }
+ ],
+ "tie_8531": [
+  [
+   25,
+   18,
+   9,
+   [
+    [
+     9,
+     1
+    ],
+    [
+     22,
+     2
+    ]
+   ]
+  ]
+ ],
+ "failure": [
+  36,
+  -8.052106283678816
+ ],
+ "first_code_failure": [
+  326,
+  8.659932100295652
+ ],
+ "affine": [
+  -0.000254446407327233,
+  66.12437985642494
+ ],
+ "checked_codes": 1609
+}

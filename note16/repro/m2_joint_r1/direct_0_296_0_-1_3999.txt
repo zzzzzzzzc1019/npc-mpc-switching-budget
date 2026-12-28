@@ -1,0 +1,17 @@
+axis=0 strict_upper_2002_mA=136878
+axis=1 strict_upper_2002_mA=45514
+axis=2 strict_upper_2002_mA=43910
+axis=3 strict_upper_2002_mA=212654
+axis=4 strict_upper_2002_mA=132046
+axis=5 strict_upper_2002_mA=28452
+axis=6 strict_upper_2002_mA=9610
+axis=7 strict_upper_2002_mA=109055
+axis=8 strict_upper_2002_mA=111044
+axis=9 strict_upper_2002_mA=30013
+axis=10 strict_upper_2002_mA=128381
+axis=11 strict_upper_2002_mA=215071
+microBox=0_296_0_-1 mode=2 jobs=1 threshold=3253843431 U_nA=2328749103
+k=0 live=2 shadow=2 visits=1 shadowVisits=1 peak=2 shadowPeak=2 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=0.084
+k=100 live=215 shadow=215 visits=5672 shadowVisits=5672 peak=215 shadowPeak=215 voltage=35 budget=0 sse=0 early=0 first=-1 seconds=0.238
+k=137 live=0 shadow=0 visits=10429 shadowVisits=10429 peak=221 shadowPeak=221 voltage=382 budget=0 sse=0 early=0 first=-1 seconds=0.335
+EXCLUDED microBox=0_296_0_-1

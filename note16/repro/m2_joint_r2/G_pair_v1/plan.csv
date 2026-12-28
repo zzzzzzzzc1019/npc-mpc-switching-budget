@@ -1,0 +1,3 @@
+id,block,arm,scenario,ell,v6,lambda_v,code,lambda_sw,L_mH,ref,archive,expectK,expectOld,expectNew,schedule,redM,redPeakV,redRMSE
+1,G,coldMargin,T2,0.7,1776884,1.776884,8531,0.008531,9.646,3,F03,-1,-1,-1,constant,1655,5.480249904,2.328749103
+2,G,upperEdge,T2,0.7,1777933,1.777933,8531,0.008531,9.646,3,F03,1481,17,7,constant,1655,5.480249904,2.328749103
