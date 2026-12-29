@@ -1,0 +1,57 @@
+{
+  "queue": {
+    "hard_fail": 25,
+    "hard_pass": 7,
+    "control_pass": 19,
+    "skip_hard": 49
+  },
+  "n_new": 51,
+  "n_grid42_trials": 77,
+  "n_probes": 19,
+  "probe_changes": 2,
+  "matrix": {
+    "reduced_fail__d2_hard_fail": 25,
+    "reduced_pass__d2_eligible": 13,
+    "reduced_pass__d2_hard_fail": 2,
+    "reduced_fail__d2_eligible": 2
+  },
+  "issues": [
+    [
+      888680,
+      8702,
+      "D"
+    ],
+    [
+      999765,
+      7166,
+      "M"
+    ]
+  ],
+  "recovered": [
+    [
+      1333020,
+      7678
+    ],
+    [
+      1110850,
+      8702
+    ]
+  ],
+  "eligible": 15,
+  "best_complete": {
+    "v6": 888680,
+    "code": 7166,
+    "red_pass": 1,
+    "red_M": "1726",
+    "red_D_hi": 7.535096329,
+    "red_R_hi": 2.225426231,
+    "n": 3,
+    "D2_state": "eligible",
+    "failures": "",
+    "observed_M": 1747,
+    "observed_D": 7.520505496253463,
+    "observed_R": 2.2121512379928214,
+    "files": "H010 H012 H011"
+  },
+  "pending_pairs": []
+}

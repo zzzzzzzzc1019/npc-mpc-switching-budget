@@ -1,0 +1,33 @@
+[
+  {
+    "ell": 1.0,
+    "file": "uv_7_8_0_51000_B1777_D8_U2285272063_windows_3999.txt",
+    "k": 3999,
+    "live": 1880,
+    "visits": 350011914,
+    "budget": 73490,
+    "voltage": 6569,
+    "sse": 291038,
+    "threshold": 3133481042,
+    "U_nA": 2285272063,
+    "sha256": "d256040792ea491a4bf203c1cf77c184d69627c1d16a1c9b8e9e9b89fea9b10a",
+    "cells": "uv_7_8_0_51000_B1777_D8_U2285272063_windows_3999.txt.cells",
+    "cellsha": "515E508E500E909A4E67810503E4283A81849B0EA6C370D917FB48A6AB0A8927",
+    "n_cells": 1880,
+    "vlo": "7",
+    "vhi": "335655000/42621073"
+  },
+  {
+    "ell": 0.7,
+    "file": "ell7_U2285272063_uv_7_8_0_51000_B1777_D8_U2285272063_windows_3999.txt",
+    "k": 2996,
+    "live": 0,
+    "visits": 8134515,
+    "budget": 0,
+    "voltage": 0,
+    "sse": 4270,
+    "threshold": 3133481042,
+    "U_nA": 2285272063,
+    "sha256": "ed86f88aa8bcb2a49bcf49776f7bdc88b0336963e96cc1536b92970f147cdd5a"
+  }
+]

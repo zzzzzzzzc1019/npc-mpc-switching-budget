@@ -6,7 +6,11 @@
 
 **[数学工作总索引 · 从九组权重寻优到闭环预算与最小字典增补](MATH.md)**
 
-**最新研究札记 16 · [局部精确权重下边界与高权重提前排除](note16/README.md)** · [English PDF](note16/Note16.pdf) · [中文证明](note16/repro/m2_joint_r3/proof.md) · [复算](note16/repro/m2_joint_r3/复算说明.md)
+**最新研究札记 17 · [性能要求改变多少，三电平 NPC 预测控制才需要重选权重？](note17/README.md)** · [七页报告](note17/kit/M2-design-limits.pdf) · [数学推导](note17/kit/公式与证明.md) · [复算包](note17/M2-design-kit.zip)
+
+在指定降阶权重切片和 6001 个电感点上，计算一对权重保持唯一最优的预算与压差范围。另在 51 对整机仿真候选中检验减少一次开通的影响。两个模型的共有候选各通过 15 对，只有 13 对一致。
+
+**研究札记 16 · [局部精确权重下边界与高权重提前排除](note16/README.md)** · [English PDF](note16/Note16.pdf) · [中文证明](note16/repro/m2_joint_r3/proof.md) · [复算](note16/repro/m2_joint_r3/复算说明.md)
 
 **研究札记 15 · [从电路约束确定权重范围、写入步长和最小修正](note15/README.md)**
 

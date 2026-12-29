@@ -1,0 +1,34 @@
+box=ell7_U2285272063_uv_7_8_0_51000_B1777_D8_U2285272063_windows_3999 mode=0 cellsha=515E508E500E909A4E67810503E4283A81849B0EA6C370D917FB48A6AB0A8927 jobs=3 threshold=3133481042 U_nA=2285272063
+k=0 live=1880 shadow=1880 visits=1880 shadowVisits=1 peak=1880 shadowPeak=1880 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=0.045
+k=100 live=1937 shadow=1937 visits=192200 shadowVisits=190321 peak=1937 shadowPeak=1937 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=1.562
+k=200 live=2011 shadow=2011 visits=388790 shadowVisits=386911 peak=2011 shadowPeak=2011 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=2.769
+k=300 live=2067 shadow=2067 visits=592163 shadowVisits=590284 peak=2067 shadowPeak=2067 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=3.195
+k=400 live=2157 shadow=2157 visits=804171 shadowVisits=802292 peak=2157 shadowPeak=2157 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=3.566
+k=500 live=2191 shadow=2191 visits=1021412 shadowVisits=1019533 peak=2191 shadowPeak=2191 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=4.019
+k=600 live=2239 shadow=2239 visits=1242973 shadowVisits=1241094 peak=2239 shadowPeak=2239 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=4.539
+k=700 live=2272 shadow=2272 visits=1468613 shadowVisits=1466734 peak=2272 shadowPeak=2272 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=5.079
+k=800 live=2348 shadow=2348 visits=1699569 shadowVisits=1697690 peak=2348 shadowPeak=2348 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=5.655
+k=900 live=2399 shadow=2399 visits=1937136 shadowVisits=1935257 peak=2399 shadowPeak=2399 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=6.251
+k=1000 live=2507 shadow=2507 visits=2182929 shadowVisits=2181050 peak=2507 shadowPeak=2507 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=6.864
+k=1100 live=2596 shadow=2596 visits=2437666 shadowVisits=2435787 peak=2596 shadowPeak=2596 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=7.492
+k=1200 live=2684 shadow=2684 visits=2701506 shadowVisits=2699627 peak=2684 shadowPeak=2684 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=8.201
+k=1300 live=2811 shadow=2811 visits=2976543 shadowVisits=2974664 peak=2811 shadowPeak=2811 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=8.955
+k=1400 live=2867 shadow=2867 visits=3260065 shadowVisits=3258186 peak=2867 shadowPeak=2867 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=9.658
+k=1500 live=2970 shadow=2970 visits=3551757 shadowVisits=3549878 peak=2970 shadowPeak=2970 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=10.435
+k=1600 live=3097 shadow=3097 visits=3855477 shadowVisits=3853598 peak=3097 shadowPeak=3097 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=11.152
+k=1700 live=3168 shadow=3168 visits=4169492 shadowVisits=4167613 peak=3168 shadowPeak=3168 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=11.785
+k=1800 live=3268 shadow=3268 visits=4491123 shadowVisits=4489244 peak=3268 shadowPeak=3268 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=12.456
+k=1900 live=3336 shadow=3336 visits=4820820 shadowVisits=4818941 peak=3336 shadowPeak=3336 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=13.180
+k=1999 live=3499 shadow=3499 visits=5158356 shadowVisits=5156477 peak=3499 shadowPeak=3499 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=13.903
+k=2000 live=3499 shadow=3499 visits=5161855 shadowVisits=5159976 peak=3499 shadowPeak=3499 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=13.912
+k=2100 live=3596 shadow=3596 visits=5516648 shadowVisits=5514769 peak=3596 shadowPeak=3596 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=14.638
+k=2200 live=3702 shadow=3702 visits=5882304 shadowVisits=5880425 peak=3702 shadowPeak=3702 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=15.368
+k=2300 live=3818 shadow=3818 visits=6258065 shadowVisits=6256186 peak=3818 shadowPeak=3818 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=16.109
+k=2400 live=3908 shadow=3908 visits=6644264 shadowVisits=6642385 peak=3908 shadowPeak=3908 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=16.819
+k=2500 live=3997 shadow=3997 visits=7039542 shadowVisits=7037663 peak=3997 shadowPeak=3997 voltage=0 budget=0 sse=0 early=0 first=-1 seconds=17.635
+k=2600 live=4055 shadow=4055 visits=7441922 shadowVisits=7440043 peak=4055 shadowPeak=4055 voltage=0 budget=0 sse=39 early=0 first=-1 seconds=18.565
+k=2700 live=3462 shadow=3462 visits=7827116 shadowVisits=7825237 peak=4055 shadowPeak=4055 voltage=0 budget=0 sse=714 early=0 first=-1 seconds=19.485
+k=2800 live=1271 shadow=1271 visits=8066867 shadowVisits=8064988 peak=4055 shadowPeak=4055 voltage=0 budget=0 sse=2974 early=0 first=-1 seconds=20.098
+k=2900 live=218 shadow=218 visits=8129424 shadowVisits=8127545 peak=4055 shadowPeak=4055 voltage=0 budget=0 sse=4048 early=0 first=-1 seconds=20.273
+k=2996 live=0 shadow=0 visits=8134515 shadowVisits=8132636 peak=4055 shadowPeak=4055 voltage=0 budget=0 sse=4270 early=0 first=-1 seconds=20.307
+EXCLUDED box=ell7_U2285272063_uv_7_8_0_51000_B1777_D8_U2285272063_windows_3999

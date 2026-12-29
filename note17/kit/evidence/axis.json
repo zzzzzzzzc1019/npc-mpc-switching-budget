@@ -1,0 +1,13 @@
+{
+  "axis_codes": 294666,
+  "visits": 117535,
+  "checks": 3822,
+  "counts": {
+    "cutM": 22460,
+    "ok": 90131,
+    "cutD": 4943,
+    "unknown": 1
+  },
+  "retained": 154283,
+  "intervals": 62397
+}

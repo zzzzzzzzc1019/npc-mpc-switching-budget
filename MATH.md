@@ -1,5 +1,7 @@
 # 三电平 NPC 预测控制数学工作总索引
 
+**[第 17 篇 · 最优权重保持区间与整机迁移反例](note17/README.md)** 由更优竞争者的最小压差反求原参数的[最优性保持条件](note17/kit/公式与证明.md)。给出[五个边界见证](note17/kit/profile.csv)、[不同电流要求的必要预算](note17/kit/physical_floor.md)和[独立的整机摘要复核](note17/kit/check_d2.py)。区分离散切片唯一最优、连续权重必要外包和整机有限表内排名。
+
 **[第 16 篇 · 冷启动双权重边界与短块排除](note16/README.md)** 给出[跨工况首码跳变](note16/repro/m2_joint_r3/edgeaudit/boundary.md)、[块首状态自由时的误差下界](note16/repro/m2_joint_r3/high/blocks.md)及[整机首次分歧核对](note16/repro/m2_joint_r3/proof.md)。在指定三工况降阶模型上保留全部并列最优解。搜索外框不保证其中的点均可行。
 
 **[第 15 篇 · 联合权重搜索与最小修正](note15/README.md)** 将问题分为[生成必要范围](note15/lower/README.md)、[固定开关码的精确最优区间](note15/cuts/README.md)、[二维写入与最少工况数](note15/strip/README.md)、[加密电感点后的量化修正](note15/check7/README.md)。所有结论明确区分给定坐标轴、局部矩形和有限工况，未证明全非负平面的最优性或连续电感域的保证。
