@@ -6,7 +6,11 @@
 
 **[数学工作总索引 · 从九组权重寻优到闭环预算与最小字典增补](MATH.md)**
 
-**最新研究札记 17 · [性能要求改变多少，三电平 NPC 预测控制才需要重选权重？](note17/README.md)** · [七页报告](note17/kit/M2-design-limits.pdf) · [数学推导](note17/kit/公式与证明.md) · [复算包](note17/M2-design-kit.zip)
+**最新研究札记 18 · [逐器件限频下的 NPC 双权重选择](note18/README.md)** · [Lean 4 证明与数据包](note18/LeanPaper2.zip) · [主定理](note18/LeanPaper2/Npc/Controller.lean) · [证明范围](note18/LeanPaper2/README.md)
+
+Lean 内核检查了给定命令档案中的超限证据和六条保留历史的逐窗峰值。全域最优性已写成条件定理，原搜索树是否覆盖所有可能胜出的参数仍待验证。
+
+**研究札记 17 · [性能要求改变多少，三电平 NPC 预测控制才需要重选权重？](note17/README.md)** · [七页报告](note17/kit/M2-design-limits.pdf) · [数学推导](note17/kit/公式与证明.md) · [复算包](note17/M2-design-kit.zip)
 
 在指定降阶权重切片和 6001 个电感点上，计算一对权重保持唯一最优的预算与压差范围。另在 51 对整机仿真候选中检验减少一次开通的影响。两个模型的共有候选各通过 15 对，只有 13 对一致。
 

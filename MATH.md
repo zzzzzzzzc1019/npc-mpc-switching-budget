@@ -1,5 +1,7 @@
 # 三电平 NPC 预测控制数学工作总索引
 
+**[第 18 篇 · Lean 4 中的单管开通约束与条件最优性](note18/README.md)** 核验了[总开通数相同而单管峰值不同的构造](note18/LeanPaper2/Npc/Hardware.lean)、[存档筛选](note18/LeanPaper2/Npc/Terminal.lean)与[六位量化行表计数](note18/LeanPaper2/Npc/GridData.lean)。[方案Ⅱ的条件定理](note18/LeanPaper2/Npc/Result.lean)依赖[八项待证义务](note18/LeanPaper2/Npc/Global.lean)。附[完整复算包](note18/LeanPaper2.zip)。
+
 **[第 17 篇 · 最优权重保持区间与整机迁移反例](note17/README.md)** 由更优竞争者的最小压差反求原参数的[最优性保持条件](note17/kit/公式与证明.md)。给出[五个边界见证](note17/kit/profile.csv)、[不同电流要求的必要预算](note17/kit/physical_floor.md)和[独立的整机摘要复核](note17/kit/check_d2.py)。区分离散切片唯一最优、连续权重必要外包和整机有限表内排名。
 
 **[第 16 篇 · 冷启动双权重边界与短块排除](note16/README.md)** 给出[跨工况首码跳变](note16/repro/m2_joint_r3/edgeaudit/boundary.md)、[块首状态自由时的误差下界](note16/repro/m2_joint_r3/high/blocks.md)及[整机首次分歧核对](note16/repro/m2_joint_r3/proof.md)。在指定三工况降阶模型上保留全部并列最优解。搜索外框不保证其中的点均可行。

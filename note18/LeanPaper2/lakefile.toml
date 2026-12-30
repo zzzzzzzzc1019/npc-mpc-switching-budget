@@ -1,0 +1,6 @@
+name = "NpcPaper2"
+version = "0.1.0"
+defaultTargets = ["Npc"]
+
+[[lean_lib]]
+name = "Npc"

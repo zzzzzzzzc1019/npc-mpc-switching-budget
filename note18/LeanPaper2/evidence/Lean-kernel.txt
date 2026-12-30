@@ -1,0 +1,173 @@
+structure Npc.Global.Audit {W D H : Type} (m : Npc.Global.Model W) (t : Npc.Global.Tree W D H) : Prop
+number of parameters: 5
+fields:
+  Npc.Global.Audit.blocks : ∀ (x : W),
+      Npc.Global.base m x →
+        Npc.Envelope.BlockInputs Npc.Terminal.unit (m.vBin x) (m.qBin x) (Npc.Global.part m x Npc.Scale.Plant.low)
+  Npc.Global.Audit.start : ∀ (x : W),
+      Npc.Global.base m x →
+        Npc.Global.score m x ≤ Npc.Terminal.cut →
+          Npc.Envelope.band (m.vBin x) (m.qBin x) → ∃ d, t.root d ∧ t.inside 0 d x
+  Npc.Global.Audit.split : ∀ (n : Nat) (d : D) (x : W),
+      n < t.depth →
+        Npc.Global.base m x →
+          Npc.Global.score m x ≤ Npc.Terminal.cut → t.inside n d x → ∃ e, t.child n d e ∧ t.inside (n + 1) e x
+  Npc.Global.Audit.hard : ∀ (n : Nat) (d : D) (x : W), n ≤ t.depth → Npc.Global.base m x → t.inside n d x → t.keep n d
+  Npc.Global.Audit.lower : ∀ (n : Nat) (d : D) (x : W) (s : Npc.Scale.Plant),
+      n ≤ t.depth → Npc.Global.base m x → t.inside n d x → ∃ u, t.path n d s u ∧ t.lower n d s u ≤ Npc.Global.part m x s
+  Npc.Global.Audit.exportLeaf : ∀ (d : D) (x : W),
+      (Npc.Global.search m t).Live Npc.Terminal.cut t.depth d → t.inside t.depth d x → Npc.Terminal.Recorded (m.run x)
+  Npc.Global.Audit.reproduce : ∀ (p : Npc.Data.Point),
+      p ∈ Npc.Data.points → m.run (Npc.Global.representative m p) = p.word
+  Npc.Global.Audit.enclose : ∀ (p : Npc.Data.Point), p ∈ Npc.Data.points → Npc.Terminal.Enclosed m.ref p
+constructor:
+  Npc.Global.Audit.mk {W D H : Type} {m : Npc.Global.Model W} {t : Npc.Global.Tree W D H}
+    (blocks :
+      ∀ (x : W),
+        Npc.Global.base m x →
+          Npc.Envelope.BlockInputs Npc.Terminal.unit (m.vBin x) (m.qBin x) (Npc.Global.part m x Npc.Scale.Plant.low))
+    (start :
+      ∀ (x : W),
+        Npc.Global.base m x →
+          Npc.Global.score m x ≤ Npc.Terminal.cut →
+            Npc.Envelope.band (m.vBin x) (m.qBin x) → ∃ d, t.root d ∧ t.inside 0 d x)
+    (split :
+      ∀ (n : Nat) (d : D) (x : W),
+        n < t.depth →
+          Npc.Global.base m x →
+            Npc.Global.score m x ≤ Npc.Terminal.cut → t.inside n d x → ∃ e, t.child n d e ∧ t.inside (n + 1) e x)
+    (hard : ∀ (n : Nat) (d : D) (x : W), n ≤ t.depth → Npc.Global.base m x → t.inside n d x → t.keep n d)
+    (lower :
+      ∀ (n : Nat) (d : D) (x : W) (s : Npc.Scale.Plant),
+        n ≤ t.depth →
+          Npc.Global.base m x → t.inside n d x → ∃ u, t.path n d s u ∧ t.lower n d s u ≤ Npc.Global.part m x s)
+    (exportLeaf :
+      ∀ (d : D) (x : W),
+        (Npc.Global.search m t).Live Npc.Terminal.cut t.depth d →
+          t.inside t.depth d x → Npc.Terminal.Recorded (m.run x))
+    (reproduce : ∀ (p : Npc.Data.Point), p ∈ Npc.Data.points → m.run (Npc.Global.representative m p) = p.word)
+    (enclose : ∀ (p : Npc.Data.Point), p ∈ Npc.Data.points → Npc.Terminal.Enclosed m.ref p) : Npc.Global.Audit m t
+structure Npc.Terminal.Enclosed (r : Npc.Scale.Reference) (p : Npc.Data.Point) : Prop
+number of parameters: 2
+fields:
+  Npc.Terminal.Enclosed.voltage : ∀ (s : Npc.Scale.Plant),
+      Npc.Circuit.voltageOK r s (Npc.Circuit.word p.word s) p.volt24
+  Npc.Terminal.Enclosed.lo7 : Npc.Envelope.rmsBound Npc.Terminal.unit p.lo7 ≤
+      Npc.Circuit.energy r Npc.Scale.Plant.low p.word.low
+  Npc.Terminal.Enclosed.hi7 : Npc.Circuit.energy r Npc.Scale.Plant.low p.word.low ≤
+      Npc.Envelope.rmsBound Npc.Terminal.unit p.hi7
+  Npc.Terminal.Enclosed.hi13 : Npc.Circuit.energy r Npc.Scale.Plant.high p.word.high ≤
+      Npc.Envelope.rmsBound Npc.Terminal.unit p.hi13
+  Npc.Terminal.Enclosed.hi10 : Npc.Circuit.energy r Npc.Scale.Plant.nominal p.word.nom ≤
+      Npc.Envelope.rmsBound Npc.Terminal.unit p.hi10
+constructor:
+  Npc.Terminal.Enclosed.mk {r : Npc.Scale.Reference} {p : Npc.Data.Point}
+    (voltage : ∀ (s : Npc.Scale.Plant), Npc.Circuit.voltageOK r s (Npc.Circuit.word p.word s) p.volt24)
+    (lo7 : Npc.Envelope.rmsBound Npc.Terminal.unit p.lo7 ≤ Npc.Circuit.energy r Npc.Scale.Plant.low p.word.low)
+    (hi7 : Npc.Circuit.energy r Npc.Scale.Plant.low p.word.low ≤ Npc.Envelope.rmsBound Npc.Terminal.unit p.hi7)
+    (hi13 : Npc.Circuit.energy r Npc.Scale.Plant.high p.word.high ≤ Npc.Envelope.rmsBound Npc.Terminal.unit p.hi13)
+    (hi10 : Npc.Circuit.energy r Npc.Scale.Plant.nominal p.word.nom ≤ Npc.Envelope.rmsBound Npc.Terminal.unit p.hi10) :
+    Npc.Terminal.Enclosed r p
+structure Npc.Result.Endpoints {W : Type} (m : Npc.Global.Model W) : Prop
+number of parameters: 2
+fields:
+  Npc.Result.Endpoints.at146 : Npc.Global.ok m 146 (m.write9 567330711 6845118)
+  Npc.Result.Endpoints.at150 : Npc.Global.ok m 150 (m.write9 509982197 6063015)
+  Npc.Result.Endpoints.improve : Npc.Global.score m (m.write9 509982197 6063015) <
+      Npc.Envelope.rmsBound Npc.Terminal.unit (2141329 * 10 ^ 21)
+constructor:
+  Npc.Result.Endpoints.mk {W : Type} {m : Npc.Global.Model W} (at146 : Npc.Global.ok m 146 (m.write9 567330711 6845118))
+    (at150 : Npc.Global.ok m 150 (m.write9 509982197 6063015))
+    (improve :
+      Npc.Global.score m (m.write9 509982197 6063015) < Npc.Envelope.rmsBound Npc.Terminal.unit (2141329 * 10 ^ 21)) :
+    Npc.Result.Endpoints m
+Npc.Controller.conditional_paper2 {D H : Type} (r : Npc.Scale.Reference)
+  (t : Npc.Global.Tree Npc.Controller.Weights D H) (cert : Npc.Global.Audit (Npc.Controller.m2 r) t) :
+  Npc.Global.AtMinimum (Npc.Controller.m2 r) 148 (Npc.Terminal.optimumCandidate r) ∧
+    Npc.Envelope.rmsBound Npc.Terminal.unit Npc.Envelope.lo ≤ Npc.Terminal.optimumCandidate r ∧
+      Npc.Terminal.optimumCandidate r ≤ Npc.Envelope.rmsBound Npc.Terminal.unit Npc.Envelope.hi ∧
+        (List.map Npc.Data.Point.word Npc.Data.points).length = 6 ∧
+          (List.map Npc.Data.Point.word Npc.Data.points).Nodup ∧
+            ∀ (j : Npc.Data.Joint),
+              (∃ x, Npc.Global.best (Npc.Controller.m2 r) 148 x ∧ (Npc.Controller.m2 r).run x = j) ↔
+                j ∈ List.map Npc.Data.Point.word Npc.Data.points
+Npc.Result.proposition5 {W D H : Type} {m : Npc.Global.Model W} {t : Npc.Global.Tree W D H} (a : Npc.Global.Audit m t) :
+  Npc.Global.AtMinimum m 148 (Npc.Terminal.optimumCandidate m.ref) ∧
+    Npc.Envelope.rmsBound Npc.Terminal.unit Npc.Envelope.lo ≤ Npc.Terminal.optimumCandidate m.ref ∧
+      Npc.Terminal.optimumCandidate m.ref ≤ Npc.Envelope.rmsBound Npc.Terminal.unit Npc.Envelope.hi ∧
+        (List.map Npc.Data.Point.word Npc.Data.points).length = 6 ∧
+          (List.map Npc.Data.Point.word Npc.Data.points).Nodup ∧
+            ∀ (j : Npc.Data.Joint),
+              (∃ x, Npc.Global.best m 148 x ∧ m.run x = j) ↔ j ∈ List.map Npc.Data.Point.word Npc.Data.points
+Npc.Result.maximal_plateau {W D H : Type} {m : Npc.Global.Model W} {t : Npc.Global.Tree W D H}
+  (a : Npc.Global.Audit m t) (ends : Npc.Result.Endpoints m) (h : Nat) :
+  Npc.Global.AtMinimum m h (Npc.Terminal.optimumCandidate m.ref) ↔ 147 ≤ h ∧ h ≤ 149
+Npc.Terminal.filter_archive {j : Npc.Data.Joint} {h : Nat} (found : Npc.Terminal.Recorded j)
+  (ok : Npc.Terminal.Device j h) (hh : h ≤ 149) : ∃ p, p ∈ Npc.Data.points ∧ j = p.word ∧ p.dev ≤ h
+Npc.GridData.table148 : Npc.GridData.summary 148 3924 2247 1326
+Npc.Quant.keepValue_count {Γ : Type} (F : Γ → Npc.Quant.Region) (a b : Nat) (ls : List Npc.Quant.Line)
+  (hw : Npc.Quant.Well ls) (hex : Npc.Quant.ExactVertical (fun x y => ∃ g, F g x y) b ls) :
+  ∃ codes,
+    codes.Nodup ∧
+      (∀ (x y : Int), (x, y) ∈ codes ↔ Npc.Quant.KeepValue F a b x y) ∧ codes.length = Npc.Quant.widthSum a ls
+Npc.Hardware.one_command_148_vs_149 :
+  let a := Npc.Hardware.balanced 1408 148;
+  let b := Npc.Hardware.alternate 1408 147;
+  a.length = 2000 ∧
+    b.length = 2000 ∧
+      Npc.Hardware.Valid Npc.Hardware.start a ∧
+        Npc.Hardware.Valid Npc.Hardware.start b ∧
+          Npc.Hardware.budget Npc.Hardware.start a = 1776 ∧
+            Npc.Hardware.budget Npc.Hardware.start b = 1776 ∧
+              (∀ (p : Npc.Hardware.Phase) (i : Npc.Hardware.Device),
+                  Npc.Hardware.count Npc.Hardware.start a p i = 148) ∧
+                Npc.Hardware.within 149 (Npc.Hardware.count Npc.Hardware.start b) ∧
+                  Npc.Hardware.count Npc.Hardware.start b Npc.Hardware.Phase.A Npc.Hardware.Device.S1 = 149 ∧
+                    ¬Npc.Hardware.within 148 (Npc.Hardware.count Npc.Hardware.start b)
+Npc.Atlas.Family.minimum262.{u, v} {X : Type u} {P : Type v} (f : Npc.Atlas.Family X P) (diam : f.SpanA)
+  (a : f.SupplyA) : Npc.Atlas.Minimum f.target f.serves 262
+Npc.Atlas.Family.minimum258.{u, v} {X : Type u} {P : Type v} (f : Npc.Atlas.Family X P) (diam : f.SpanAB)
+  (a : f.SupplyA) (b : f.SupplyB) : Npc.Atlas.Minimum f.target f.serves 258
+Npc.Dual.support_upper_full {rows : List Npc.Dual.Row} {D x y r : Int} (inc : Npc.Dual.Includes Npc.Dual.support rows)
+  (ok : Npc.Dual.Feasible rows D x y r) : 54467823156728838323875337795926328 * r < 54519952244414967437712280473 * D
+'Npc.Controller.conditional_paper2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Controller.digit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Controller.cell_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Controller.constant_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Prefix.eq29_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Prefix.Search.theorem1' depends on axioms: [propext, Quot.sound]
+'Npc.Scale.energy_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Envelope.region' depends on axioms: [propext, Quot.sound]
+'Npc.Envelope.cutoff_ticks' does not depend on any axioms
+'Npc.Data.block_sums' does not depend on any axioms
+'Npc.Result.count_accepted' depends on axioms: [propext, Quot.sound]
+'Npc.Terminal.filter_archive' depends on axioms: [propext, Quot.sound]
+'Npc.Result.peak_exact' depends on axioms: [propext, Quot.sound]
+'Npc.Result.total_and_legal' depends on axioms: [propext, Quot.sound]
+'Npc.Result.proposition5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Result.eq48d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Result.eq48e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Result.maximal_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Result.feasible146' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Hardware.one_command_148_vs_149' depends on axioms: [propext, Quot.sound]
+'Npc.Hardware.sliding_II_implies_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Quant.command_implies_value' does not depend on any axioms
+'Npc.Quant.corners_fail_for_union' depends on axioms: [propext, Quot.sound]
+'Npc.Quant.command_iff_common_corners' depends on axioms: [propext, Quot.sound]
+'Npc.Quant.keepValue_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.GridData.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.GridData.table147' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.GridData.table148' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.GridData.table149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Atlas.eq45' does not depend on any axioms
+'Npc.Atlas.segments' does not depend on any axioms
+'Npc.Atlas.eq52_endpoints' does not depend on any axioms
+'Npc.Atlas.eq52_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Atlas.voltage_if' does not depend on any axioms
+'Npc.Atlas.voltage_pair' does not depend on any axioms
+'Npc.Atlas.Family.minimum262' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Atlas.Family.minimum258' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Dual.radius_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Dual.multiplier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Dual.support_upper_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Npc.Dual.support_approach' depends on axioms: [propext, Classical.choice, Quot.sound]
