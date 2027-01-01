@@ -6,7 +6,11 @@
 
 **[数学工作总索引 · 从九组权重寻优到闭环预算与最小字典增补](MATH.md)**
 
-**最新研究札记 19 · [共同权重下的性能保持与命令保持](note19/README.md)** · [多工况倍率与取等条件](note19/proof.md) · [单管边界与量化误差](note19/NPC.md) · [复算包](note19/FCS_performance_reproducibility.zip)
+**最新研究札记 20 · [容差改变闭环命令后，三电平 NPC 还能达到怎样的跟踪性能？](note20/README.md)** · [物理下界](note20/physical.md) · [闭环容差界与反例](note20/tolerance.md) · [最少干预](note20/TAC_B1_K2/README.md) · [整机对照](note20/paired/README.md)
+
+在给定低电感范围内排除 1.44 A 跟踪目标。在另一标称构造实例上，2000 拍内的容差尾部固定时允许向上 40 码，逐拍独立变化时只保证 14 码。附计算程序、局部周期轨道证明、六组已有整机仿真及 455 行冻结重评分。
+
+**研究札记 19 · [共同权重下的性能保持与命令保持](note19/README.md)** · [多工况倍率与取等条件](note19/proof.md) · [单管边界与量化误差](note19/NPC.md) · [复算包](note19/FCS_performance_reproducibility.zip)
 
 在两类标量二元系统中给出半径比的精确上界及差额分解。另在三电平 NPC 降阶模型中复核两条单管开通从 151 增至 152 的路径，检验量化步长的储存误差。D2 整机试验脚本已提供，结果待验证。
 

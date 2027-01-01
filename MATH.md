@@ -1,5 +1,7 @@
 # 三电平 NPC 预测控制数学工作总索引
 
+**[第 20 篇 · 容差闭环性能与物理极限](note20/README.md)** 提供[多尺度电流误差下界](note20/physical.md)、[闭环扰动半径与性能损失](note20/tolerance.md)、[最少两次更新实例与动作树](note20/TAC_B1_K2/README.md)、[仿真与冻结重评分](note20/paired/README.md)。[快速复核](note20/check.py)可在本地运行，完整枚举另有入口。
+
 **[第 19 篇 · 共同权重的鲁棒半径与取等条件](note19/README.md)** 给出[多工况精确倍率、差额恒等式与切点偏移界](note19/proof.md)，并在双权重降阶模型中单独检验[局部斜率修正与量化边界翻转](note19/NPC.md)。[独立分区检验](note19/independent4.py)和[完整复算包](note19/FCS_performance_reproducibility.zip)可离线运行。
 
 **[第 18 篇 · Lean 4 中的单管开通约束与条件最优性](note18/README.md)** 核验了[总开通数相同而单管峰值不同的构造](note18/LeanPaper2/Npc/Hardware.lean)、[存档筛选](note18/LeanPaper2/Npc/Terminal.lean)与[六位量化行表计数](note18/LeanPaper2/Npc/GridData.lean)。[方案Ⅱ的条件定理](note18/LeanPaper2/Npc/Result.lean)依赖[八项待证义务](note18/LeanPaper2/Npc/Global.lean)。附[完整复算包](note18/LeanPaper2.zip)。
